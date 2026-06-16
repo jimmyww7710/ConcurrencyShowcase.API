@@ -1,6 +1,6 @@
 # ConcurrencyShowcase.API 🚀
 
-[![.NET 9.0](https://img.shields.io/badge/.NET-9.0-blue.svg)](https://dotnet.microsoft.com/)
+[![.NET 10.0](https://img.shields.io/badge/.NET-10.0-blue.svg)](https://dotnet.microsoft.com/)
 [![Docker](https://img.shields.io/badge/Docker-Enabled-blue.svg)](https://www.docker.com/)
 [![Redis](https://img.shields.io/badge/Redis-Distributed_Lock-red.svg)](https://redis.io/)
 
@@ -63,3 +63,4 @@ Get-Job | Remove-Job
 ```
 
 ### 4. Test Result
+<img width="1798" height="902" alt="螢幕擷取畫面 2026-06-16 151614" src="https://github.com/user-attachments/assets/2d74e55a-7dff-4571-8f82-fb7b8c6a859a" />
